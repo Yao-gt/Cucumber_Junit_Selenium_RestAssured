@@ -1,0 +1,131 @@
+Request method:	POST
+Request URI:	http://161.97.65.64:8080/api_gateway_micec/security/usuario/registrarPacienteUsuario
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "nombres": "Juan",
+    "apellidoMaterno": "Torres",
+    "apellidoPaterno": "Sanchez",
+    "email": "8472abhjbc@gmail.com",
+    "password": "Axzbs12s",
+    "telefonoMovil": "987654321"
+}
+HTTP/1.1 200 
+X-Application-Context: application
+Date: Wed, 27 Apr 2022 18:16:43 GMT
+Keep-Alive: timeout=20
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+
+{
+    "estado": 1,
+    "mensaje": "Se registro correctamente.",
+    "token": {
+        "idUsuario": "auth0|6269888a6ec552006969c3e3",
+        "code": "cnh0OsGWC8xKl6NH",
+        "idToken": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjNFRFpzTTVNLWhxWEU5T3NfTTVMTiJ9.eyJuaWNrbmFtZSI6Ijg0NzJhYmhqYmMiLCJuYW1lIjoiODQ3MmFiaGpiY0BnbWFpbC5jb20iLCJwaWN0dXJlIjoiaHR0cHM6Ly9zLmdyYXZhdGFyLmNvbS9hdmF0YXIvNmEwNjEzY2E3MTRmYmFiMTFlYzQ2ZDA2NzI3YzQ3NTU_cz00ODAmcj1wZyZkPWh0dHBzJTNBJTJGJTJGY2RuLmF1dGgwLmNvbSUyRmF2YXRhcnMlMkY4NC5wbmciLCJ1cGRhdGVkX2F0IjoiMjAyMi0wNC0yN1QxODoxNjo0My4wNjBaIiwiZW1haWwiOiI4NDcyYWJoamJjQGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJpc3MiOiJodHRwczovL2Rldi1tY2VjLXBhY2llbnRlLnVzLmF1dGgwLmNvbS8iLCJzdWIiOiJhdXRoMHw2MjY5ODg4YTZlYzU1MjAwNjk2OWMzZTMiLCJhdWQiOiJ5NDZlNEl3YnBndlB0QkxtekhuZ0ExZnNTUTNxUnp2ZyIsImlhdCI6MTY1MTA4MzQwMywiZXhwIjoxNjUxMTE5NDAzfQ.oQFvevQt40GVP-h06DTXtm4v-xCz0wHn21IespmfRqrqnULfJM1RM3sGiBPiUUFF7YjXjUtwjLUZQUe7s7WQqCXNaCf4wA1kiG9J9cEmwDIZ7OFqgm1LjjaDdtB_OqSspq521260EccP9zMtG8GBDDdOzlNEyqxCzIptmVyHFKV2xStCpoPKgSROczZ3ypf_hvzqR3YyV54AR2eF8t2mL4cM-5EyxLKsfBdnZgBPAYPwuQnEl_mWjV8ryHKUIME-plrMFFEpnGxY50G2FoQ5e2tnUCdhOxf6gF0fNg6gIRY71souD64JnPwNcopUvwbECzk00joO_XcNlL32j7XAFg",
+        "accessToken": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjNFRFpzTTVNLWhxWEU5T3NfTTVMTiJ9.eyJpc3MiOiJodHRwczovL2Rldi1tY2VjLXBhY2llbnRlLnVzLmF1dGgwLmNvbS8iLCJzdWIiOiJhdXRoMHw2MjY5ODg4YTZlYzU1MjAwNjk2OWMzZTMiLCJhdWQiOlsiZmVfbWljZWMiLCJodHRwczovL2Rldi1tY2VjLXBhY2llbnRlLnVzLmF1dGgwLmNvbS91c2VyaW5mbyJdLCJpYXQiOjE2NTEwODM0MDMsImV4cCI6MTY1MTE2OTgwMywiYXpwIjoieTQ2ZTRJd2JwZ3ZQdEJMbXpIbmdBMWZzU1EzcVJ6dmciLCJzY29wZSI6Im9wZW5pZCBwcm9maWxlIGVtYWlsIGFkZHJlc3MgcGhvbmUiLCJndHkiOiJwYXNzd29yZCJ9.VJwzFNmGvDVI4ebRBIPAnndY2uaA7dUbb4G-NebGSSrtMyUIjV_urma82RVXxGK6xsTMu9urucncXnXCwTDlmVCJAb-yDh2d5ZaAuEQxU5pkSD5waWBwAhe_3jebwVoFiIL9adk4cX45djrQGJffKSCc4X6Olmb0bl9NWnEnLWAdZ3VgPsoqK0QpVGkGVncXGGdPiVXCUUcJ7QVewenzTQsbJxXLCsYy4QcigcS7cQfM9F73YC8CVo6R2cCbbPO-m4HKrcf2Yqh3pdSlneEInc7TCCDDxK-yUUcS0P6AyTrZ5l7bc9S8ORR20ldLN3-0P_Ngkr_2nNx8dcig8AzhoA",
+        "nonce": "0c8oFyqcvb2Bq6ylPAvqol5QaNymQLBP",
+        "fechaCreado": "2022-04-27 13:16:43.150291",
+        "ultimoAcceso": "2022-04-27 13:16:43.150291"
+    },
+    "pagina": null
+}
+Request method:	GET
+Request URI:	http://161.97.65.64:8080/be_micec/paciente/obtenerPacientePorIdUsuario?idUsuario=auth0%7C6269888a6ec552006969c3e3
+Proxy:			<none>
+Request params:	<none>
+Query params:	idUsuario=auth0|6269888a6ec552006969c3e3
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Wed, 27 Apr 2022 18:16:45 GMT
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{
+    "estado": 1,
+    "mensaje": "Se obtuvo el paciente correctamente",
+    "codigoError": null,
+    "paciente": {
+        "idPaciente": "00000000171",
+        "nombres": "Juan",
+        "apellidoPaterno": "Sanchez",
+        "apellidoMaterno": "Torres",
+        "usuario": "auth0|6269888a6ec552006969c3e3",
+        "email": "8472abhjbc@gmail.com"
+    }
+}
+Request method:	PUT
+Request URI:	http://161.97.65.64:8080/api_gateway_micec/security/usuario/actualizarPacienteUsuario
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		codUsuario=auth0|6269888a6ec552006969c3e3
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "nombres": null,
+    "apellidoMaterno": null,
+    "apellidoPaterno": null,
+    "newEmail": "newEmailTestki@gmail.com",
+    "newPassword": null
+}
+HTTP/1.1 200 
+X-Application-Context: application
+Date: Wed, 27 Apr 2022 18:17:06 GMT
+Keep-Alive: timeout=20
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+
+{
+    "estado": 1,
+    "mensaje": "Actualizado correctamente"
+}
+Request method:	DELETE
+Request URI:	http://161.97.65.64:8080/api_gateway_micec/security/usuario/eliminarPacienteUsuario
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		codUsuario=auth0|6269888a6ec552006969c3e3
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+X-Application-Context: application
+Date: Wed, 27 Apr 2022 18:17:27 GMT
+Keep-Alive: timeout=20
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+
+{
+    "estado": 1,
+    "mensaje": "Eliminado correctamente"
+}
